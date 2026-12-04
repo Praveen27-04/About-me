@@ -1,0 +1,164 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #080808;
+    color: white;
+    line-height: 1.6;
+}
+
+header {
+    background: #111;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+nav h2 {
+    color: #00aaff;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #00aaff;
+}
+
+.hero {
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.profile img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #00aaff;
+    box-shadow: 0 0 20px #0077ff;
+    animation: float 3s ease-in-out infinite;
+}
+
+h1 {
+    margin-top: 20px;
+    font-size: 30px;
+}
+
+h1 span {
+    color: #00aaff;
+}
+
+.typing {
+    color: #aaa;
+    margin: 10px 0 20px;
+}
+
+button {
+    background: #008cff;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #005bbb;
+    transform: scale(1.05);
+}
+
+#message {
+    margin-top: 15px;
+    color: #00aaff;
+}
+
+.card {
+    background: #151515;
+    margin: 20px auto;
+    padding: 25px;
+    width: 85%;
+    max-width: 700px;
+    border-radius: 15px;
+    border: 1px solid #252525;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #008cff;
+}
+
+.card h2 {
+    color: #00aaff;
+    margin-bottom: 12px;
+}
+
+.card ul,
+.card ol {
+    padding-left: 25px;
+}
+
+.card a {
+    color: #00aaff;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #888;
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+@media (max-width: 600px) {
+    h1 {
+        font-size: 25px;
+    }
+
+    .card {
+        width: 92%;
+    }
+}
+.card a {
+    display: inline-block;
+    background: #008cff;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 20px;
+    text-decoration: none;
+    margin-top: 10px;
+}
+
+.card a:hover {
+    background: #005bbb;
+}
